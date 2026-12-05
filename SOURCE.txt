@@ -1,3 +1,3 @@
 Source: https://raw.githubusercontent.com/MilkDromedaStudios/all-of-eaglercraft/main/EaglercraftX%201.20.6%20WASM.html
-Fetched: 2026-12-05T01:30:50Z
+Fetched: 2026-12-05T01:46:40Z
 Size: 55598521 bytes
